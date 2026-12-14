@@ -1,10 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "de.profilfoto-ki/passbild-regel-check",
-  "title": "Passbild-Regel-Check",
-  "description": "Sagt für Ausweis, Reisepass, Führerschein, Bewerbung und Visum (Deutschland), ob ein selbst gemachtes Foto erlaubt ist, mit Quellen und Stand-Datum.",
+  "title": "Passbild-Regel-Check (Deutschland)",
+  "description": "Ob ein selbst gemachtes Foto für Ausweis, Pass, Führerschein, Bewerbung & Visum (DE) gilt.",
   "version": "0.1.0",
-  "websiteUrl": "https://www.profilfoto-ki.de",
+  "websiteUrl": "https://profilfoto-ki.de/",
+  "repository": {
+    "url": "https://github.com/TRW123123/passbild-regel-check-mcp",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
